@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">ArchDroid</string>
+    <string name="action_open_archive">Open Archive</string>
+    <string name="action_open_folder">Open Folder</string>
+    <string name="btn_build">Build ISO</string>
+    <string name="txt_log">Log:</string>
+    <string name="iso_result">ISO built: %s</string>
+    <string name="sha256">SHA-256: %s</string>
+    <string name="sharing">Share</string>
+    <string name="saving">Save</string>
+</resources>

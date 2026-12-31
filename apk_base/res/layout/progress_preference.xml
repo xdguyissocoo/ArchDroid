@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:paddingTop="16.0dp" android:paddingBottom="16.0dp" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingStart="?android:listPreferredItemPaddingStart" android:paddingEnd="?android:listPreferredItemPaddingEnd"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textAppearance="?android:textAppearanceSmall" android:textColor="?android:colorAccent" android:layout_gravity="start|center" android:id="@android:id/title" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="@string/searching" android:layout_weight="1.0" />
+    <ProgressBar android:layout_gravity="center_vertical" android:id="@id/scanning_progress" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="32.0dp" android:layout_marginStart="16.0dp" style="?android:progressBarStyleSmallTitle" />
+</LinearLayout>

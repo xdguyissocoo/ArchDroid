@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <Preference android:selectable="false" android:key="pref_static_explanation" android:summary="@string/recommendation_summary" android:order="0" />
+    <PreferenceCategory android:persistent="false" android:title="@string/recommendations_heading" android:key="recommendation_category" android:order="1" />
+    <Preference android:icon="@drawable/ic_settings_gear" android:persistent="false" android:title="@string/recommendation_manage" android:key="manage" android:order="2" />
+</PreferenceScreen>
